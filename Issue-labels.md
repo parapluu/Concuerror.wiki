@@ -1,5 +1,3 @@
-# [Issue labels](https://github.com/parapluu/Concuerror/labels)
-
 Here is the meaning behind the [labels](https://github.com/parapluu/Concuerror/labels) currently used in [Concuerror Issues](https://github.com/parapluu/Concuerror/issues).
 
 ## General
