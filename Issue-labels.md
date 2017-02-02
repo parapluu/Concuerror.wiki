@@ -10,6 +10,10 @@ Issues where the tool is not behaving according to expectations.
 
 Suggestions for new features or improvements on existing ones.
 
+### [website](https://github.com/parapluu/Concuerror/labels/website)
+
+Issues that are related to the Github Pages website (http://parapluu.github.io/Concuerror)
+
 ### [maintenance](https://github.com/parapluu/Concuerror/labels/maintenance)
 
 Issues that affect developers and not users of Concuerror.
