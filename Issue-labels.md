@@ -20,13 +20,13 @@ Issues that affect developers and not users of Concuerror.
 
 ## Related to [Waffle](https://waffle.io/parapluu/concuerror)
 
-### [ready](https://github.com/parapluu/Concuerror/labels/ready)
-
-Issues that anyone could start working on. An invitation to the community.
-
 ### [in progress](https://github.com/parapluu/Concuerror/labels/in%20progress)
 
 Signals that there is someone currently working on the issue. Should have at least a branch that refers to the Issue.
+
+### [ready](https://github.com/parapluu/Concuerror/labels/ready)
+
+Issues that anyone could start working on. An invitation to the community.
 
 ## University/Research related
 
