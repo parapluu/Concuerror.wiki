@@ -24,7 +24,7 @@ Issues that affect developers and not users of Concuerror.
 
 Signals that there is someone currently working on the issue. Should have at least a branch that refers to the Issue.
 
-### [ready](https://github.com/parapluu/Concuerror/labels/ready)
+### [help wanted](https://github.com/parapluu/Concuerror/labels/help%20wanted)
 
 Issues that anyone could start working on. An invitation to the community.
 
